@@ -1,0 +1,6 @@
+{
+  "name": "Nouha Perfume",
+  "description": "An exquisite Moroccan boutique for luxury oriental, niche, and French fragrances in Marrakesh, created by Ridwan Al-Maghrawi and Amin.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
